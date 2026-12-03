@@ -116,7 +116,7 @@
       if (String(body.password || '').length < 6) return reply(400, { error: 'The password needs at least 6 characters.' });
       const r = await auth('signup?redirect_to=' + encodeURIComponent(location.origin + location.pathname),
         { email, password: body.password, data: { name } });
-      if (!r.ok) return reply(400, { error: /already/i.test(authMsg(r.d)) ? 'This email already has an account – please log in.' : authMsg(r.d) });
+      if (!r.ok) return reply(400, { error: /already|duplicate|exists/i.test(authMsg(r.d)) ? 'This email already has an account – please log in.' : authMsg(r.d) });
       const user = r.d.user || r.d;
       if (!r.d.access_token) {                 // email confirmation is switched on
         remember({ id: shortId(user.id), name, email, emailHint: hint(email), hasPassword: true, practiced: 0, mastered: 0, updated: '' });
