@@ -311,7 +311,8 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   made for this and deleted again at the user's request). Real protection of the local app = the Windows login.
 
 ### 2026-12-03 – App icon (browser tab + phone home screen)
-- New icon: teal square, white "A1", German flag bar (made with Pillow; files in `icons/`).
+- Icon: teal gradient, white "A1", "DEUTSCH" pill and a gold "MJ" badge (user picked this from several designs;
+  made with Pillow; files in `icons/`; maskable version keeps the badge inside the safe zone).
   favicon.ico / favicon-32.png (browser tab), apple-touch-icon.png (iPhone), icon-192/512 + maskable (Android).
 - `manifest.json` (name "A1 Deutsch Trainer by MJ", short name "A1 Deutsch", teal theme, standalone) → "Add to Home
   screen" now shows the icon and name and opens like an app without the browser bar.
