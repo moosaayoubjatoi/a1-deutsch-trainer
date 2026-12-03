@@ -283,3 +283,17 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
 - Made in one place: `pwField()` in app.js + `.pw` / `.pw-eye` styles. Edge's own built-in reveal icon is hidden so
   there are never two eyes. The eye is a plain button (type="button"), so it never submits the form.
 - Tested on a separate copy (port 8799): toggle works, login with the box shown still works, no JS errors.
+
+### 2026-12-03 – UI tweaks + the app is online
+- Top bar: profile ID no longer shown anywhere; "Log out" is a clear button. Footer: "A1 Deutsch Trainer by MJ".
+- **Online version:** https://a1-deutsch-trainer-iota.vercel.app (Vercel, auto-deploys on every push to GitHub).
+  - Code: https://github.com/moosaayoubjatoi/a1-deutsch-trainer (public; `data/` and `My_Description.md` are git-ignored).
+  - Supabase project `a1-deutsch-trainer` (org "MJ", free, Europe). Table `public.progress` (one JSON row per user),
+    row-level security: each user reads/writes only their own row; anonymous access refused (tested).
+  - `cloud.js` answers the app's `/api/...` calls with Supabase Auth + REST, so app.js works the same online and locally.
+    On localhost it is switched off – the local app (server.py + data/profiles) is unchanged.
+  - `config.js` holds the Supabase URL + publishable key (public by design). The secret key is never used.
+  - Supabase Auth: Site URL + redirect = the Vercel link. Email confirmation is on; Supabase's built-in email only
+    delivers to the project owner's address (fine for personal use; other users would need custom SMTP).
+  - `.vercelignore` keeps server.py, .bat, source/, HISTORY.md, README.md and data/ off the website (checked: 404).
+- Moving progress online: local app → Settings → Export, then online app → Settings → Import.
