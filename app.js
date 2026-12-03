@@ -470,6 +470,7 @@
           ${pwField('lpass', 'Password', 'current-password')}
           <div class="err" id="lerr"></div>
           <button class="btn big">Log in</button>
+          ${CLOUD ? '<button type="button" class="linkbtn forgot" id="forgot">Forgot password?</button>' : ''}
         </form>
         <form id="registerForm" class="new-profile">
           <input class="type-in" id="rname" maxlength="40" placeholder="Your name (shown in the app)" autocomplete="name" required>
@@ -497,6 +498,13 @@
       if (r.ok) return openProfile(r.data.profile, r.data.token);
       if (r.data.error === 'needs-setup') { $('#lerr').textContent = 'This profile has no password yet – click it above to set one.'; return; }
       $('#lerr').textContent = r.data.error || 'Login failed.';
+    };
+    if ($('#forgot')) $('#forgot').onclick = async () => {
+      const email = $('#lemail').value.trim();
+      if (!email) { $('#lerr').textContent = 'Type your email above, then click "Forgot password?" again.'; $('#lemail').focus(); return; }
+      const r = await api('/api/forgot', { email });
+      $('#lerr').textContent = r.ok ? '' : (r.data.error || 'Could not send the email.');
+      if (r.ok) toast('Check your email – click the link in it to choose a new password.');
     };
     $('#registerForm').onsubmit = async e => {
       e.preventDefault();
@@ -545,6 +553,28 @@
     const focusWrap = focusId && app.querySelector(`.profile-wrap[data-id="${focusId}"]`);
     if (focusWrap) openUnlock(focusWrap);
     else if (!list.length) $('#rname').focus();
+  }
+
+  function renderNewPassword() {                        // online: opened from the "reset password" email
+    view = 'profiles'; footer.className = 'footer hidden'; document.onkeydown = null;
+    document.body.classList.add('no-profile'); updateTop();
+    app.innerHTML = `<div class="session"><h1>Choose a new password</h1>
+      <p class="sub">Your progress stays as it is – only the password changes.</p>
+      <form class="card new-profile" id="npForm">
+        ${pwField('np1', 'New password (min. 6 characters)', 'new-password')}
+        ${pwField('np2', 'Repeat new password', 'new-password')}
+        <div class="err" id="nperr"></div>
+        <button class="btn big">Save password &amp; log in</button>
+      </form></div>`;
+    $('#np1').focus();
+    $('#npForm').onsubmit = async e => {
+      e.preventDefault();
+      if ($('#np1').value !== $('#np2').value) { $('#nperr').textContent = 'The two passwords are not the same.'; return; }
+      const r = await api('/api/set-password', { password: $('#np1').value });
+      if (!r.ok) { $('#nperr').textContent = r.data.error || 'Could not save the password.'; return; }
+      openProfile(r.data.profile, r.data.token);
+      toast('New password saved ✓');
+    };
   }
 
   /* ---------------- home / dashboard ---------------- */
@@ -1072,7 +1102,8 @@
 
   /* ---------------- start ---------------- */
   if (SERVER) {
-    resumeLogin().then(ok => { if (!ok) renderProfiles(); });
+    if (CLOUD && window.A1_RECOVERY) renderNewPassword();
+    else resumeLogin().then(ok => { if (!ok) renderProfiles(); });
   } else {
     // Opened directly as a file: old browser-only mode. Offer to hand this progress to the file-based app.
     try { loadState(JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { loadState({}); }

@@ -138,6 +138,31 @@
       const st = await saveProgress(body.progress, opts.keepalive);
       return reply(st === 401 ? 401 : st < 300 ? 200 : st, { ok: st < 300 });
     }
+    if (path === '/api/forgot') {               // "Forgot password?" -> Supabase sends a reset link by email
+      const email = String(body.email || '').trim();
+      if (!email) return reply(400, { error: 'Please type your email first.' });
+      const r = await auth('recover?redirect_to=' + encodeURIComponent(location.origin + location.pathname), { email });
+      return r.ok ? reply(200, { ok: true }) : reply(r.status === 429 ? 429 : 400, { error: r.status === 429
+        ? 'Too many emails – please wait a few minutes and try again.' : authMsg(r.d) });
+    }
+    if (path === '/api/set-password') {         // after clicking the reset link: save the new password, then log in
+      const rec = window.A1_RECOVERY;
+      if (!rec) return reply(401, { error: 'The reset link has expired – please ask for a new one.' });
+      if (String(body.password || '').length < 6) return reply(400, { error: 'The password needs at least 6 characters.' });
+      const r = await realFetch(C.url + '/auth/v1/user', { method: 'PUT',
+        headers: { apikey: C.key, Authorization: 'Bearer ' + rec.access_token, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: body.password }) });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) {
+        const m = authMsg(d);
+        return reply(400, { error: /different|same/i.test(m) ? 'Please choose a password you have not used before.'
+          : /jwt|token|expired|session/i.test(m) || r.status === 401 || r.status === 403 ? 'The reset link has expired – click "Forgot password?" again for a new one.' : m });
+      }
+      keep(stamp({ access_token: rec.access_token, refresh_token: rec.refresh_token, expires_in: rec.expires_in, user: d }));
+      window.A1_RECOVERY = null;
+      const p = await loadProfile();
+      return p ? reply(200, { token: sess.access_token, profile: p }) : reply(500, { error: 'Password saved – please log in.' });
+    }
     if (path === '/api/logout') {
       const t = sess && sess.access_token;
       keep(null);
@@ -159,7 +184,11 @@
       .then(t => handle(String(url), { method: 'POST', body: t, keepalive: true })).catch(() => {});
     return true;
   };
-  // Coming back from the "confirm your email" link: the link logs in by itself, but we keep it simple –
-  // clear it from the address bar and let the person log in with their password.
+  // Links from Supabase emails put tokens in the address (#...). A password-reset link opens the
+  // "choose a new password" page; anything else is just cleared from the address bar.
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('type') === 'recovery' && h.get('access_token')) {     // came from the "reset password" email
+    window.A1_RECOVERY = { access_token: h.get('access_token'), refresh_token: h.get('refresh_token'), expires_in: +h.get('expires_in') || 3600 };
+  }
   if (/access_token|error_description/.test(location.hash)) history.replaceState(null, '', location.pathname);
 })();

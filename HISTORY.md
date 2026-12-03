@@ -303,3 +303,7 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   From now on the online app and the local app keep separate progress – use one of them.
 - Short link added: **https://mj-a1-deutsch.vercel.app** (Vercel domain on the same project; the -iota link still works).
   Supabase Site URL + redirect updated to it. Plan: later deutsch.moosajatoi.com once the portfolio domain is bought.
+- Online "Forgot password?" (under Log in): Supabase emails a reset link → the app opens "Choose a new password" →
+  saves it and logs in; progress unchanged. Note: Supabase's built-in email only reaches the project owner's address.
+- Reminder: local and online are separate accounts – local = moosaayoub110@… (password only stored as a hash),
+  online = the owner's professional Gmail.
