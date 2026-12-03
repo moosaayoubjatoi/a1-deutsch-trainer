@@ -333,3 +333,64 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
 - Home tile hover texts shortened (e.g. "Answered wrong – back today and tomorrow", "Right, but after 8 s – back tomorrow").
   ⏱ in "Words that trip you up" = right but after 8 s / unsure; wrong answers always count as ✗ (any time).
 - "Words that trip you up": ✗ red, ⏱ amber, ✓ green; counts that are 0 are hidden (e.g. "✗ 4 · ✓ 1").
+
+---
+
+## Blueprint for the next level (A2 / B1) – build ALL of this from the first version
+
+The user wants the A2 (later B1) app to come out like the finished A1 app straight away. Rules and features:
+
+**Content**
+- Source: the user's own notes, made from YouTube videos. A2 words come from those notes only.
+  Extra Goethe words of the same level (or lower, max B1) are allowed only as wrong answer options.
+- Meanings and notes are clean English only (no Roman Urdu), with spelling and wrong meanings fixed.
+  The user's raw notes are kept unchanged in `source/<level>-vocab-original-notes.txt`.
+- Grammar hints go in the `tip` field. Word ids come from the German word, so progress survives any text edits.
+
+**Learning logic** (keep exactly as in A1)
+- No daily new-word limit. Leitner boxes `[0,1,2,4,8,16,32]` days. Familiar = box 3, mastered = box 5.
+- Timer: 12 s, and a timeout counts as wrong. Answer times:
+  - right in under 6 s = mastered;
+  - right in 6–8 s = familiar;
+  - right after 8 s or "I wasn't sure" = revision. This counts as right, never wrong.
+- Wrong answers come back in the same lesson ("TRY AGAIN"). Slow answers come back once ("ONE MORE TIME").
+- Mastery check button: familiar words answered under 6 s become mastered.
+- Wrong options look like the answer (same spelling, root, topic or article). Each option shows what it means,
+  and "❌ You picked … = …" appears for a wrong pick.
+
+**Home screen** (wording settled with the user)
+- Tiles: new today · words started (shown as "N / total") · to re-learn · in revision · familiar · mastered · not started.
+- Hover texts stay short, e.g. "Answered wrong – back today and tomorrow", "Right, but after 8 s – back tomorrow".
+- No extra summary line under the tiles. Accuracy "today vs yesterday" sits in the daily-goal line.
+- Daily goal 500 XP (10 XP per right answer, 5 if slow or a retry).
+- "Words that trip you up": ✗ red, ⏱ amber, ✓ green, and zeros are hidden.
+- Streak = consecutive days with at least 1 answer (today counts until midnight).
+
+**Look** ("Clean Pro", chosen with the UI/UX Pro Max skill)
+- Inter font. Teal `#0D9488` primary, orange `#EA580C` action, green right, red wrong.
+- Flat cards with 1 px borders, light and dark mode (☀/☾ button), mobile layout at 375 px.
+- SVG icons, not emoji. Themed tooltips (`ui.js`). Teal desktop cursor (arrow and hand).
+- Eye button inside every password box.
+- App icon: teal gradient with the level in big white text, a "DEUTSCH" pill and a gold "MJ" badge
+  (A1 → A2 for the next app). `manifest.json` provides "Add to Home screen".
+
+**Branding and privacy**
+- Credit MJ: "by MJ" next to the logo, footer "A1 Deutsch Trainer by MJ". Never write "Claude" anywhere
+  (code, UI, docs, commit messages).
+- Never show the profile ID to the user. "Log out" is a clear button in the top bar.
+
+**Accounts and data**
+- Local: `server.py` + `data/profiles/<ID>.json` (PBKDF2 hashes, daily backups, `reset_password.py`).
+  Known profiles are listed on top; click one and enter the password.
+- Online: `cloud.js` answers the same `/api/...` calls through Supabase.
+  - Table `progress` with row-level security; email confirmation off.
+  - "Forgot password?" plus the note "Please remember your password – it cannot be reset by email yet".
+- Online and local progress are separate. Move it with Export / Import, or by a one-time SQL copy.
+
+**Process**
+- Test every change on an isolated copy: `--port 8799 --no-browser`. First check that `/api/profiles` is empty and that
+  `sessionStorage['a1-cloud-test']` is NOT set (otherwise the test talks to the real Supabase).
+- Never modify the user's profile file. Back it up before anything risky.
+- Ask before deleting files, pushing new repos, or making OAuth/account changes.
+- Git: `data/`, `My_Description.md`, root screenshots (`/*.png`) and local .bat helpers are ignored.
+  Vercel auto-deploys on push. `.vercelignore` keeps server/source files off the website.
