@@ -479,6 +479,7 @@
           <input class="type-in" type="email" id="remail" placeholder="Email" autocomplete="username" required>
           ${pwField('rpass', 'Password (min. 6 characters)', 'new-password')}
           ${pwField('rpass2', 'Repeat password', 'new-password')}
+          ${CLOUD ? `<p class="pw-note">${ic('alert')} <b>Please remember your password</b> – it cannot be reset by email yet.</p>` : ''}
           ${data.legacy.exists ? `<label class="legacy"><input type="checkbox" id="legacy" checked>
             Bring in my earlier practice (${data.legacy.practiced} words practiced before accounts existed)</label>` : ''}
           <div class="err" id="rerr"></div>

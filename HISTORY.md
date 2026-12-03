@@ -322,3 +322,4 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   progress legend "Learning" → **Still learning** (= to re-learn + in revision). Numbers unchanged (checked: all add up to 631).
 - Daily goal default 100 → **500 XP** (≈ 50 right answers ≈ 3–4 lessons ≈ 15 min). One-time `goalFix` migration moves
   profiles that still had 100 to 500; any other value the user chose stays.
+- Online register form: amber note "Please remember your password – it cannot be reset by email yet."
