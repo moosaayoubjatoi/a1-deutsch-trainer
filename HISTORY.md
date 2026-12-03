@@ -375,7 +375,7 @@ The user wants the A2 (later B1) app to come out like the finished A1 app straig
   (A1 → A2 for the next app). `manifest.json` provides "Add to Home screen".
 
 **Branding and privacy**
-- Credit MJ: "by MJ" next to the logo, footer "A1 Deutsch Trainer by MJ". Never write "Claude" anywhere
+- Credit MJ: "by MJ" next to the logo, footer "A1 Deutsch Trainer by MJ". Never name any AI tool or assistant anywhere
   (code, UI, docs, commit messages).
 - Never show the profile ID to the user. "Log out" is a clear button in the top bar.
 
