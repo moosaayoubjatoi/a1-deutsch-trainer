@@ -301,3 +301,5 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   their progress is saved under their own login. (Trade-off: no "forgot password" email until custom SMTP is added.)
 - The owner's local progress (631 words) was copied into the online account once via SQL (local file only read).
   From now on the online app and the local app keep separate progress – use one of them.
+- Short link added: **https://mj-a1-deutsch.vercel.app** (Vercel domain on the same project; the -iota link still works).
+  Supabase Site URL + redirect updated to it. Plan: later deutsch.moosajatoi.com once the portfolio domain is bought.

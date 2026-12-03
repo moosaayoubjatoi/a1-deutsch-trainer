@@ -3,7 +3,7 @@
 A vocabulary trainer for the German **A1** level (Goethe). It is built from my own A1 notes and works a bit like
 Duolingo, but it is focused on remembering words **quickly**: every answer is timed.
 
-**Live:** https://a1-deutsch-trainer-iota.vercel.app
+**Live:** https://mj-a1-deutsch.vercel.app
 
 ## What it does
 
