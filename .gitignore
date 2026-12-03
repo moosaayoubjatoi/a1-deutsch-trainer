@@ -7,3 +7,7 @@ Reset Local Password.bat
 /*.png
 /*.jpg
 /*.jpeg
+reset_password.py
+HISTORY.md
+source/*-original-notes.txt
+source/design-backup/
