@@ -320,6 +320,28 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 .chip.on { border-color: var(--primary); color: var(--primary); background: var(--primary-bg); }
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 14px; z-index: 50; box-shadow: 0 10px 30px -10px rgb(0 0 0 / .4); }
 
+/* ---------- themed cursor (desktop mouse only) ---------- */
+@media (pointer: fine) {
+  html, body { cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"%3E%3Cpath d="M5 3 L5 22 L10 17 L13.5 24.5 L16.8 23 L13.4 15.8 L20 15.8 Z" fill="%230D9488" stroke="%23fff" stroke-width="1.8" stroke-linejoin="round"/%3E%3C/svg%3E') 5 3, auto; }
+  a, button:not(:disabled), label.btn, .chip, .lesson-row, .opt:not(:disabled), .tile, select, [data-go], .linkbtn, .pw-eye, input[type=checkbox] {
+    cursor: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="%23fff" stroke="%230D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"%3E%3Cpath d="M18 11V9.5a1.8 1.8 0 0 0-3.6 0V10M14.4 10V8.5a1.8 1.8 0 0 0-3.6 0V10M10.8 10V3.8a1.8 1.8 0 0 0-3.6 0V14l-1.9-1.9a1.8 1.8 0 0 0-2.6 2.6l3.9 4.6c1.4 1.6 3 2.7 5.6 2.7h1.9a6 6 0 0 0 6-6V11a1.8 1.8 0 0 0-3.6 0"/%3E%3C/svg%3E') 9 3, pointer;
+  }
+  input[type=text], input[type=email], input[type=password], input[type=number], input:not([type]), textarea { cursor: text; }
+  button:disabled, .action:disabled { cursor: not-allowed; }
+}
+
+/* ---------- themed tooltip (replaces the browser's white title box) ---------- */
+.tip-pop {
+  position: fixed; z-index: 100; left: 0; top: 0; pointer-events: none;
+  background: var(--card); color: var(--ink); border: 1px solid var(--line-2); border-radius: 10px;
+  padding: 8px 11px; font-size: 13px; line-height: 1.45; font-weight: 500;
+  box-shadow: 0 10px 28px -10px rgb(15 23 42 / .35); border-left: 3px solid var(--primary);
+  opacity: 0; transform: translateY(4px); transition: opacity .14s var(--ease), transform .14s var(--ease);
+}
+.tip-pop.below { transform: translateY(-4px); }
+.tip-pop.on { opacity: 1; transform: none; }
+.overview > div[data-tip], .overview > div[title] { cursor: help; }
+
 /* ---------- responsive ---------- */
 @media (max-width: 760px) {
   .grid.two { grid-template-columns: 1fr; }

@@ -323,3 +323,9 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
 - Daily goal default 100 → **500 XP** (≈ 50 right answers ≈ 3–4 lessons ≈ 15 min). One-time `goalFix` migration moves
   profiles that still had 100 to 500; any other value the user chose stays.
 - Online register form: amber note "Please remember your password – it cannot be reset by email yet."
+
+### 2026-12-03 – Themed cursor + themed tooltips
+- Desktop (mouse) only: teal arrow cursor, teal-outlined hand on buttons/clickable things, normal text cursor in
+  input boxes (CSS `@media (pointer: fine)`, SVG data-URI cursors in style.css). Phones are unchanged.
+- New `ui.js`: every `title="..."` explanation now shows a styled bubble (card colour, teal edge, follows light/dark)
+  instead of the browser's white box. Desktop: hover / keyboard focus. Phone: tap a tile to see its explanation (3 s).
