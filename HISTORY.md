@@ -297,3 +297,7 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
     delivers to the project owner's address (fine for personal use; other users would need custom SMTP).
   - `.vercelignore` keeps server.py, .bat, source/, HISTORY.md, README.md and data/ off the website (checked: 404).
 - Moving progress online: local app → Settings → Export, then online app → Settings → Import.
+- Email confirmation switched OFF in Supabase (Auth → Sign In / Providers) so anyone can register and start at once;
+  their progress is saved under their own login. (Trade-off: no "forgot password" email until custom SMTP is added.)
+- The owner's local progress (631 words) was copied into the online account once via SQL (local file only read).
+  From now on the online app and the local app keep separate progress – use one of them.
