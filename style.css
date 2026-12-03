@@ -147,6 +147,7 @@ body:has(.session) .credit { display: none; }
 .overview { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; margin: 14px 0 12px; }
 .overview > div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 12px 10px; text-align: left; cursor: default; }
 .overview b { display: block; font-size: 24px; font-weight: 800; letter-spacing: -.6px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.overview b .of { font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: 0; }
 .overview span { font-size: 11px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; }
 .overview .o b { color: var(--accent); } .overview .r b { color: var(--amber); }
 .overview .b b { color: var(--primary); } .overview .g b { color: var(--green); }

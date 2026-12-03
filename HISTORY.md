@@ -329,3 +329,4 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   input boxes (CSS `@media (pointer: fine)`, SVG data-URI cursors in style.css). Phones are unchanged.
 - New `ui.js`: every `title="..."` explanation now shows a styled bubble (card colour, teal edge, follows light/dark)
   instead of the browser's white box. Desktop: hover / keyboard focus. Phone: tap a tile to see its explanation (3 s).
+- "Words started" tile shows the total too: e.g. **20** / 631 (total small and grey).

@@ -638,7 +638,7 @@
       <h1>Guten Tag${PROFILE ? ', ' + esc(PROFILE.name) : ''}!</h1>
       <div class="overview">
         <div title="Words you saw for the very first time today (right or wrong)"><b>${d.newWords}</b><span>new today</span></div>
-        <div title="Seen at least once – answered right, still being practiced"><b>${total - counts.new}</b><span>words started</span></div>
+        <div title="Words you have practised at least once, out of all ${total} A1 words"><b>${total - counts.new}<small class="of"> / ${total}</small></b><span>words started</span></div>
         <div class="o" title="Answered wrong – you learn these again (they come back in 0–2 days)"><b>${counts.learning - revising}</b><span>to re-learn</span></div>
         <div class="r" title="Answered right but slowly (or 'I wasn't sure') and not yet quick – comes back for revision"><b>${revising}</b><span>in revision</span></div>
         <div class="b" title="Answered right in 6–8 seconds – next reviews after 4 and 8 days"><b>${counts.familiar}</b><span>familiar</span></div>
