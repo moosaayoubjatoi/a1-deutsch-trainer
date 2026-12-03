@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .vercel/
 Reset Local Password.bat
+/*.png
+/*.jpg
+/*.jpeg
