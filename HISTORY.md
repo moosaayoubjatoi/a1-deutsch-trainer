@@ -309,3 +309,9 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   online = the owner's professional Gmail.
 - Local password reset: run `python reset_password.py <email>` in this folder (a temporary double-click .bat was
   made for this and deleted again at the user's request). Real protection of the local app = the Windows login.
+
+### 2026-12-03 – App icon (browser tab + phone home screen)
+- New icon: teal square, white "A1", German flag bar (made with Pillow; files in `icons/`).
+  favicon.ico / favicon-32.png (browser tab), apple-touch-icon.png (iPhone), icon-192/512 + maskable (Android).
+- `manifest.json` (name "A1 Deutsch Trainer by MJ", short name "A1 Deutsch", teal theme, standalone) → "Add to Home
+  screen" now shows the icon and name and opens like an app without the browser bar.
