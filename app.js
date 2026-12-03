@@ -59,7 +59,7 @@
     words: {},           // id -> {box, due, seen, right, wrong, last}
     days: {},            // 'YYYY-MM-DD' -> {xp, right, wrong, newWords}
     settings: {
-      dailyGoal: 100, newPerDay: 15, sessionSize: 15, autoSpeak: true, timerSecs: 12, knownSecs: 8,
+      dailyGoal: 500, newPerDay: 15, sessionSize: 15, autoSpeak: true, timerSecs: 12, knownSecs: 8,
       lessons: LESSONS.map(l => l.id), types: TYPES.map(t => t[0]),
     },
   });
@@ -83,6 +83,8 @@
       });
       S.knownFix = true;
     }
+    // v4: the old default goal (100 XP = ~10 right answers) was reached in minutes -> 500 XP (~50 right answers).
+    if (!S.goalFix) { if (S.settings.dailyGoal === 100) S.settings.dailyGoal = 500; S.goalFix = true; }
     // v3: words already answered within half the timer (6 s), with no mistake and never slow -> mastered.
     if (!S.fastMasterFix) {
       Object.values(S.words).forEach(p => {
@@ -634,9 +636,9 @@
     app.innerHTML = `
       <h1>Guten Tag${PROFILE ? ', ' + esc(PROFILE.name) : ''}!</h1>
       <div class="overview">
-        <div title="New words you answered for the first time today"><b>${d.newWords}</b><span>learned today</span></div>
+        <div title="Words you saw for the very first time today (right or wrong)"><b>${d.newWords}</b><span>new today</span></div>
         <div title="Seen at least once – answered right, still being practiced"><b>${total - counts.new}</b><span>words started</span></div>
-        <div class="o" title="Answered wrong – being learned again (comes back in 0–2 days)"><b>${counts.learning - revising}</b><span>learning</span></div>
+        <div class="o" title="Answered wrong – you learn these again (they come back in 0–2 days)"><b>${counts.learning - revising}</b><span>to re-learn</span></div>
         <div class="r" title="Answered right but slowly (or 'I wasn't sure') and not yet quick – comes back for revision"><b>${revising}</b><span>in revision</span></div>
         <div class="b" title="Answered right in 6–8 seconds – next reviews after 4 and 8 days"><b>${counts.familiar}</b><span>familiar</span></div>
         <div class="g" title="Answered right within 6 seconds – checked again after 16 days"><b>${counts.mastered}</b><span>mastered</span></div>
@@ -672,7 +674,7 @@
         <div class="legend">
           <span><i style="background:var(--green)"></i>Mastered ${counts.mastered}</span>
           <span><i style="background:var(--blue)"></i>Familiar ${counts.familiar}</span>
-          <span><i style="background:var(--orange)"></i>Learning ${counts.learning}</span>
+          <span><i style="background:var(--orange)"></i>Still learning ${counts.learning}</span>
           <span><i style="background:var(--line)"></i>Not started ${counts.new}</span>
         </div>
       </div>
@@ -1043,7 +1045,7 @@
           : `Profile <b>${esc(PROFILE.name)}</b> – progress is saved automatically in <code>data/profiles/${PROFILE.id}.json</code> (plus a daily backup in <code>data/backups/</code>).`)
         : 'Progress is only saved in this browser. Start the app with <b>Start A1 German.bat</b> to save it in a file under your name.'}</p>
       <div class="card settings">
-        <label>Daily goal (XP, 10 per correct answer) <input type="number" id="goal" min="10" step="10" value="${st.dailyGoal}"></label>
+        <label>Daily goal (XP – 10 per right answer, 500 ≈ 50 right answers) <input type="number" id="goal" min="10" step="10" value="${st.dailyGoal}"></label>
         <label>Questions per lesson <input type="number" id="ssize" min="5" max="50" value="${st.sessionSize}"></label>
         <label><span>Seconds per question (sentences get 8 more · 0 = no timer)<br>
           <span class="word-note">When time runs out the word counts as "I don't know".</span></span>

@@ -316,3 +316,9 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   favicon.ico / favicon-32.png (browser tab), apple-touch-icon.png (iPhone), icon-192/512 + maskable (Android).
 - `manifest.json` (name "A1 Deutsch Trainer by MJ", short name "A1 Deutsch", teal theme, standalone) → "Add to Home
   screen" now shows the icon and name and opens like an app without the browser bar.
+
+### 2026-12-03 – Clearer home labels + bigger daily goal
+- Tiles: "learned today" → **new today** (first time seen, right or wrong); "learning" → **to re-learn** (answered wrong);
+  progress legend "Learning" → **Still learning** (= to re-learn + in revision). Numbers unchanged (checked: all add up to 631).
+- Daily goal default 100 → **500 XP** (≈ 50 right answers ≈ 3–4 lessons ≈ 15 min). One-time `goalFix` migration moves
+  profiles that still had 100 to 500; any other value the user chose stays.
