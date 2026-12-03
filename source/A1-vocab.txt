@@ -1,0 +1,650 @@
+# format: type|article|German|meaning|note|tip   (all meanings and notes in English; the original notes are in A1-vocab-original-notes.txt)
+#1|Reisen
+n|der|Tag|day||
+n|der|Fernseher|TV / television||
+n|der|Balkon|balcony||
+n|der|Personalausweis|ID card||
+n|der|Reisepass|passport||
+n|die|Nacht|night||
+n|die|Woche|week||
+n|die|Stadt|city / town||
+n|die|Fahrkarte|ticket (for a train or bus)||
+n|die|Speisekarte|menu||
+n|das|Jahr|year||
+n|das|Einzelzimmer|single room||
+n|das|Geld|money||
+n|das|Hotel|hotel||
+n|das|Restaurant|restaurant||
+n|der|Bus|bus||
+n|der|Zug|train||
+n|der|Urlaub|holiday / vacation||
+n|der|Ausflug|trip / outing||
+n|der|Automat|machine (vending / ticket machine)|Geldautomat = ATM, Fahrkartenautomat = ticket machine|
+n|die|Bahn|railway / train|In Germany there are the S-Bahn and the U-Bahn; that is how Bahn differs from Zug.|
+n|die|Information|information||
+n|die|Übernachtung|overnight stay||
+n|die|Rezeption|reception||
+n|die|Sehenswürdigkeit|tourist attraction / sight||
+n|das|Auto|car||
+n|das|Taxi|taxi||
+n|das|Land|country||
+n|das|Ausland|abroad / foreign countries||
+n|das|Flugzeug|airplane||
+n|das|Museum|museum||
+n|der|See|lake||
+n|der|Rucksack|backpack||
+n|der|Koffer|suitcase||
+n|der|Fahrplan|timetable||
+n|der|Schalter|counter / switch||
+n|die|Zeit|time||
+n|die|Reisetasche|travel bag||
+n|die|Abfahrt|departure||
+n|die|Ankunft|arrival||
+n|die|Auskunft|information (at an information desk)||
+n|das|Meer|sea||
+n|das|Gepäck|luggage||
+n|das|Reisebüro|travel agency||
+n|das|Visum|visa||
+n|das|Reiseziel|destination||
+v||reisen|to travel||
+v||fahren|to drive / to go (by vehicle)||
+v||fliegen|to fly||
+v||abfahren|to depart||
+v||ankommen|to arrive||
+v||besuchen|to visit|used for visiting people|
+v||übernachten|to stay overnight||
+v||bleiben|to stay||
+v||parken|to park||
+v||kosten|to cost||
+v||reservieren|to reserve / to book||
+v||besichtigen|to visit (a sight or place)|used for tourist attractions and places, not people|
+v||bezahlen|to pay||
+v||abholen|to pick up||
+v||einsteigen|to get on (a train, bus)||
+v||aussteigen|to get off (a train, bus)||
+v||umsteigen|to change (trains, buses)||
+v||warten|to wait||
+a||gut|good||
+a||schlecht|bad||
+a||günstig|reasonably priced / cheap||
+a||billig|cheap||
+a||teuer|expensive||
+a||klein|small||
+a||groß|big||
+a||hoch|high||
+a||niedrig|low||
+a||fremd|foreign / strange||
+a||international|international||
+a||zufrieden|satisfied||
+a||unzufrieden|dissatisfied||
+a||glücklich|happy||
+a||pünktlich|punctual / on time||
+a||höflich|polite||
+a||freundlich|friendly||
+a||endlich|finally||
+o||und|and||
+o||aber|but||
+o||oder|or||
+o||auch|also||
+o||nach|to / towards / after||
+o||zu|to||
+o||mit|with||
+o||ohne|without||
+o||in|in||
+o||auf|on||
+o||über|about / over||
+o||unter|under / below||
+o||um|at (time)|used for clock times, e.g. um 17:00 Uhr|
+o||wie viel?|how much?||
+o||wie viele?|how many?||
+o||ab|from||
+o||von ... bis|from ... until||
+o||leider|unfortunately||
+o||momentan|currently||
+p||Gute Reise!|Have a good trip!||
+p||Schöne Ferien!|Have a nice holiday!||
+p||Guten Appetit!|Enjoy your meal!||
+#2|Wohnen
+n|der|Raum|room||
+n|der|Baum|tree||
+n|der|Garten|garden||
+n|der|Eingang|entrance||
+n|der|Ausgang|exit||
+n|die|Wohnung|apartment / flat||
+n|die|Küche|kitchen||
+n|die|Wand|wall||
+n|die|Dusche|shower||
+n|die|Toilette|toilet||
+n|das|Haus/Apartment|house / apartment||
+n|das|Wohnzimmer|living room||
+n|das|Schlafzimmer|bedroom||
+n|das|Kinderzimmer|children's room||
+n|das|Bad/Badezimmer|bathroom||
+n|der|Mieter|tenant||
+n|der|Vermieter|landlord||
+n|der|Nachbar|neighbour||
+n|der|Aufzug/Lift|lift / elevator||
+n|der|Stock|floor (storey)|e.g. which floor you live on|
+n|die|Miete|rent|Warmmiete = rent including heating, Kaltmiete = rent without heating|
+n|die|Tür|door||
+n|die|Haustür|front door (of a house)||
+n|die|Garage|garage||
+n|die|Treppe|stairs||
+n|die|Etage|floor (storey)|e.g. which floor you live on|
+n|das|Bild|picture||
+n|das|Foto|photo||
+n|das|Fenster|window||
+n|das|Licht|light||
+n|das|Handtuch|towel||
+n|das|Sofa|sofa||
+n|der|Schlüssel|key||
+n|der|Stuhl|chair||
+n|der|Tisch|table||
+n|der|Herd|stove / cooker||
+n|der|Kühlschrank|fridge||
+n|die|Lampe|lamp||
+n|die|Uhr|clock / watch||
+n|die|Kaffeemaschine|coffee machine||
+n|die|Waschmaschine|washing machine||
+n|die|Reparatur|repair||
+n|das|Bett|bed||
+n|das|Erdgeschoss|ground floor||
+n|das|Untergeschoss|basement||
+n|das|Esszimmer|dining room||
+n|das|Arbeitszimmer|study / home office||
+v||wohnen|to live (somewhere)||
+v||mieten|to rent (as a tenant)||
+v||vermieten|to rent out / to let||
+v||umziehen|to move (to a new home)||
+v||ausziehen|to move out||
+v||einziehen|to move in||
+v||baden/sich duschen|to take a bath / to take a shower||
+v||anmelden|to register||
+v||anmachen|to turn on||
+v||ausmachen|to turn off||
+v||ausfüllen|to fill in / to fill out||
+v||finden|to find||
+v||suchen|to look for / to search||
+v||liegen|to lie|for an apartment or place: to be located|
+v||auf sein|to be open||
+v||zu sein|to be closed||
+v||aufmachen|to open||
+v||zumachen|to close||
+v||einrichten|to furnish||
+a||exklusiv|excluding / exclusive||
+a||inklusiv|including / inclusive||
+a||frei/verfügbar|free / available||
+a||besetzt|busy / occupied||
+a||hell|bright / light||
+a||dunkel|dark||
+a||kostenlos|free of charge||
+a||alt|old||
+a||neu|new||
+a||modern|modern||
+a||weg|away / gone||
+a||möbliert|furnished||
+a||schnell|fast||
+a||nett|nice||
+a||schön|beautiful||
+a||viel|much / a lot||"very" is sehr
+a||kurz|short||
+a||telefonisch|by telephone||
+o||am|on (days, weekends)|e.g. am Montag, am Wochenende|
+o||im|in (months, seasons)|e.g. im Mai, im Sommer|
+o||für|for||
+o||seit|since / for (time)||
+o||dabei|with it / present||
+o||schon|already||
+o||Wo?|Where?||
+o||Wie groß?|How big?|Wie groß ist Ihre Wohnung?|
+o||Wie hoch?|How high? (How much?)|Wie hoch ist die Miete?|
+o||Wann?|When?||
+o||jetzt|now||
+o||später|later||
+#3|Essen & Trinken
+n|der|Saft|juice||
+n|der|Durst|thirst||thirsty = durstig
+n|der|Hunger|hunger||hungry = hungrig
+n|der|Apfel|apple||
+n|der|Honig|honey||
+n|die|Orange|orange||
+n|die|Birne|pear||
+n|die|Banane|banana||
+n|die|Kirsche|cherry||
+n|die|Sahne|cream||
+n|das|Frühstück|breakfast||
+n|das|Essen|food / meal|Mittagessen = lunch, Abendessen = dinner|
+n|das|Mittagessen|lunch||
+n|das|Abendessen|dinner||
+n|das|Öl|oil||
+n|das|Gemüse|vegetables||
+n|das|Obst|fruit||
+n|der|Zucker|sugar||
+n|der|Käse|cheese||
+n|der|Kuchen|cake||
+n|der|Salat|salad||
+n|der|Reis|rice||
+n|die|Milch|milk||
+n|die|Butter|butter||
+n|die|Zwiebel|onion||
+n|die|Kartoffel|potato||
+n|die|Marmelade|jam||
+n|das|Salz|salt||
+n|das|Brot|bread||
+n|das|Brötchen|bread roll||
+n|das|Ei|egg||
+n|das|Eis|ice cream / ice||
+n|der|Fisch|fish||
+n|der|Schinken|ham (pork)||
+n|der|Kaffee|coffee||
+n|der|Tee|tea||
+n|der|Wein|wine||
+n|die|Gurke|cucumber||
+n|die|Wurst|sausage||
+n|die|Limone|lime||lemon = die Zitrone
+n|die|Tomate|tomato||
+n|die|Speise|dish / food||
+n|die|Suppe|soup||
+n|das|Fleisch|meat||
+n|das|Hähnchen|chicken||
+n|das|Wasser|water||
+n|das|Mehl|flour||
+n|das|Bier|beer||
+n|der|Topf|pot||
+n|der|Teller|plate||
+n|der|Löffel|spoon||
+n|der|Pfeffer|pepper||
+n|der|Geschmack|taste||
+n|die|Pfanne|pan||
+n|die|Flasche|bottle||
+n|die|Gabel|fork||
+n|die|Tasse|cup||
+n|die|Rechnung|bill||
+n|das|Glas|glass||
+n|das|Lebensmittel|food / groceries||
+n|das|Messer|knife||
+n|das|Getränk|drink||
+n|das|Ketchup|ketchup||
+p||pro Kilo|per kilo||
+p||pro Stück|per piece||
+p||eine Dose Erbsen|a tin of peas|Dose is used for things packed in tins (cans).|
+p||eine Packung Milch|a carton of milk||
+p||eine Tasse Tee|a cup of tea||
+p||eine Kiste Bier|a crate of beer||
+p||eine Flasche Wasser|a bottle of water||
+p||eine Tafel Schokolade|a bar of chocolate||
+v||essen|to eat||
+v||trinken|to drink||
+v||geben|to give||
+v||nehmen|to take||
+v||frühstücken|to have breakfast||
+v||brauchen|to need||
+v||kaufen|to buy||
+v||schmecken|to taste||
+v||bestellen|to order||
+v||bringen|to bring||
+v||grillen|to grill / to barbecue||
+v||kochen|to cook||
+v||backen|to bake||
+v||vorbereiten|to prepare||
+v||schneiden|to cut||
+v||schälen|to peel||
+v||braten|to fry||
+a||spät|late||
+a||frisch|fresh||
+a||warm|warm||
+a||heiß|hot||
+a||kalt|cold||
+a||bar|in cash||
+a||lecker|delicious / tasty||
+a||gesund|healthy||
+a||krank|ill / sick||
+a||süß|sweet||
+a||salzig|salty||
+a||bitter|bitter||
+a||sauer|sour||
+a||hungrig|hungry||
+a||durstig|thirsty||
+a||satt|full (after eating)||
+a||voll|full||
+a||leer|empty||
+a||wenig|little / not much||
+p||Ich habe Hunger.|I am hungry.||
+p||Ich habe keinen Hunger.|I am not hungry.||
+p||Möchten Sie gerne eine Tasse Kaffee?|Would you like a cup of coffee?||
+p||Haben Sie eine Speisekarte?|Do you have a menu?||
+p||Ich nehme Zwiebelsuppe und einen Salat.|I'll have onion soup and a salad.||
+p||Wann frühstücken Sie?|When do you have breakfast?||
+p||Was essen Sie zu Abend?|What do you eat for dinner?||
+#4|Kleidung
+n|der|Pullover/Pulli|pullover / jumper||
+n|der|Rock|skirt||
+n|der|Schuh|shoe||
+n|der|Handschuh|glove||
+n|der|Hut|hat||
+n|die|Hose|trousers / pants||
+n|die|Jacke|jacket||
+n|die|Bluse|blouse||
+n|die|Unterwäsche|underwear||
+n|die|Mütze|cap / beanie||
+n|das|Hemd|shirt||
+n|das|Unterhemd|vest / undershirt||
+n|das|T-Shirt|T-shirt||
+n|das|Kleid|dress||
+n|das|Abendkleid|evening gown||
+n|der|Schal|scarf / shawl||
+n|der|Anzug|suit (for men)||
+n|der|Arbeitsanzug|work suit / overalls||
+n|der|Badeanzug|swimsuit||
+n|der|Schmuck|jewellery||
+n|die|Größe|size||
+n|die|Mode|fashion||
+n|die|Brille|glasses||
+n|die|Farbe|colour||
+n|die|Socke|sock||
+n|das|Kostüm|suit (for women) / costume||
+n|das|Leder|leather||
+n|das|Armband|bracelet||
+n|der|Mantel|coat (long)||
+v||tragen|to wear / to carry||
+v||passen|to fit||
+v||sich anziehen|to get dressed / to put on clothes||
+v||sich ausziehen|to get undressed / to take off clothes||
+v||sich umziehen|to change clothes||
+v||waschen|to wash||
+v||bügeln|to iron||
+v||aussehen|to look (like)||
+v||verkaufen|to sell||
+v||verschenken|to give away (as a gift)|also: to give away for free|
+v||wechseln|to change||
+v||gefallen|to like (to please)||
+a||bequem|comfortable||
+a||unbequem|uncomfortable||
+a||elegant|elegant||
+a||schick|stylish / chic||
+a||modisch|fashionable||
+a||altmodisch|old-fashioned / outdated||
+a||locker|loose / relaxed||
+a||lang|long||
+a||bunt|colourful||
+a||sportlich|sporty||
+a||perfekt|perfect||
+p||Du siehst gut/schick aus.|You look good / stylish.||
+p||Die Bluse gefällt mir.|I like the blouse.||
+p||Die Jacke passt mir perfekt.|The jacket fits me perfectly.||
+p||Draußen ist es sehr kalt. Ich ziehe mir einen Mantel an.|It is very cold outside. I put on a coat.|Mantel = long coat|
+p||Mein Anzug ist bequem.|My suit is comfortable.||
+#5|Einkaufen
+n|der|Laden|shop||
+n|der|Kunde|customer||
+n|der|Kiosk|kiosk|a small stall where newspapers, drinks etc. are sold|
+n|der|Markt|market|Supermarkt = supermarket|
+n|der|Supermarkt|supermarket||
+n|der|Preis|price||
+n|die|Tüte|bag|Einkaufstüte = shopping bag|
+n|die|Einkaufstüte|shopping bag||
+n|die|Bestellung|order||
+n|die|Warteschlange|queue / waiting line|Warte = wait, Schlange = snake. From a distance, a line of people standing a bit here and there looks like a snake.|
+n|die|Abteilung|department / section||
+n|die|Apotheke|pharmacy||
+n|das|Geschäft|shop / store||
+n|das|Angebot|offer||
+n|das|Kaufhaus|department store||
+n|das|Produkt|product||
+n|der|Kassierer|cashier||
+n|der|Einkaufswagen|shopping trolley||
+n|der|Einkaufskorb|shopping basket||
+n|der|Kassenbon|receipt||
+n|der|Beleg|receipt / proof of payment||
+n|die|Süßigkeit|sweet / candy||
+n|die|Backware|baked goods||
+n|die|Kasse|checkout / till (where you pay)||
+n|die|Zeitung|newspaper||
+n|die|Zeitschrift|magazine||
+n|das|Einkaufszentrum|shopping centre||
+n|das|Gewicht|weight||
+n|das|Kilo|kilo||
+n|das|Gramm|gram||
+n|das|Pfund|pound (500 g)|the "pf" is spoken together: "pfunt"|
+n|das|Magazin|magazine||
+n|der|Job|job||
+n|der|Reiseführer|travel guide||
+n|der|Drucker|printer||
+n|der|Schreibtisch|desk||
+n|der|Verkäufer|salesperson||
+n|die|Teilzeit|part-time|Vollzeit = full-time|
+n|die|Vollzeit|full-time||
+n|die|Bank|bank||
+n|die|Briefmarke|stamp||
+n|die|Bäckerei|bakery||
+n|die|Oberbekleidung|outerwear|clothes like a jacket that you wear on top of other clothes|
+n|das|Paket|parcel / package||
+n|das|Bankkonto|bank account||
+n|das|Geschenk|gift / present||
+n|das|Ding|thing||
+n|das|Möbel|furniture||
+v||kaufen/einkaufen|to buy / to shop||
+v||verkaufen|to sell||
+v||kosten|to cost||
+v||helfen|to help||
+v||bekommen|to receive / to get||
+v||sparen|to save|Geld sparen = to save money|
+v||ausgeben|to spend|Geld ausgeben = to spend money|
+v||anbieten|to offer|the verb that goes with Angebot (offer)|
+v||einpacken|to pack / to wrap||
+v||auspacken|to unpack / to unwrap||
+v||umtauschen|to exchange (something you bought)||
+a||preiswert|good value for money||
+a||gratis|free||
+a||umsonst|free||
+a||kostenlos|free of charge||
+a||reduziert|reduced|On a label, "30 % reduziert" means the price is reduced by 30 %.|
+a||ausverkauft|sold out||
+a||geschlossen|closed|offen = open|
+a||offen|open||
+a||wenig|little / not much||
+a||gebraucht|used / second-hand||
+a||nagelneu|brand new||
+a||spontan|spontaneous / spontaneously||
+a||bereit|ready||
+a||privat|private||
+a||bargeldlos|cashless||
+a||verpackungsfrei|packaging-free|things sold without packaging|
+p||Ich gehe zum Supermarkt.|I am going to the supermarket.||
+p||Ich gehe einkaufen.|I am going shopping.||
+p||Ich will etwas für dich kaufen.|I want to buy something for you.||ich will = I want (not "I will")
+p||Ich suche ein Geschenk für meinen Vater.|I am looking for a gift for my father.||
+p||Das Modegeschäft ist am Sonntag geschlossen.|The fashion shop is closed on Sunday.||
+p||Gibt es hier Kleidung für Kinder?|Are there clothes for children here?||
+p||Wo kann ich Sportkleidung finden?|Where can I find sportswear?||
+#6|Mixed
+n|der|Vater/Vati|father / dad||
+n|der|Großvater/Opa|grandfather / grandpa||
+n|der|Junge|boy||
+n|der|Sohn|son||
+n|der|Bruder|brother||
+n|die|Mutter/Mutti|mother / mum||
+n|die|Großmutter/Oma|grandmother / grandma||
+n|die|Familie|family||
+n|die|Tochter|daughter||
+n|die|Schwester|sister||
+n|das|Baby|baby||
+n|das|Enkelkind|grandchild||
+n|das|Mädchen|girl||
+n|das|Kind|child / kid||
+n|der|Ehemann|husband|Ehemann = husband, Mann = man|
+n|der|Mann|man||
+n|der|Herr|Mr / gentleman||
+n|der|Nachbar|neighbour (male)||
+n|der|Freund|friend (male) / boyfriend||
+n|der|Onkel|uncle||
+n|die|Ehefrau|wife|Ehefrau = wife, Frau = woman|
+n|die|Frau|woman / Mrs||
+n|die|Dame|lady / madam||
+n|die|Nachbarin|neighbour (female)||
+n|die|Freundin|friend (female) / girlfriend||
+n|die|Tante|aunt||
+n|der|Park|park||
+n|der|Parkplatz|car park / parking space||
+n|der|Marktplatz|marketplace||
+n|der|Getränkemarkt|drinks shop||
+n|der|Waschsalon|laundromat|a shop where you can wash clothes|
+n|die|Stadt|city||
+n|die|Straße|street||
+n|die|Kneipe/Disko|pub / disco||
+n|die|Bibliothek|library||
+n|die|Buchhandlung|bookshop||
+n|das|Kino|cinema||
+n|das|Kaffeehaus|coffee house / café||
+n|das|Krankenhaus|hospital||
+n|das|Büro|office||
+n|das|Rathaus|town hall|where you register your apartment|
+n|die|Schule|school||
+n|die|Post|post office / mail||
+n|die|Universität|university||
+n|die|Werkstatt|workshop / repair shop||
+n|die|Stelle|position / place / job||
+n|das|Gebäude|building||
+n|das|Fotogeschäft|photo shop||
+n|das|Blumengeschäft|flower shop||
+n|die|Arztpraxis|doctor's practice||
+n|die|Bushaltestelle|bus stop||
+n|die|Tankstelle|petrol station / filling station||
+n|die|Brücke|bridge||
+n|der|Kopf|head||
+n|der|Körper|body||
+n|der|Bauch|stomach / belly||
+n|der|Zahn|tooth||plural: die Zähne = teeth
+n|der|Fuß|foot||plural: die Füße = feet
+n|die|Nase|nose||
+n|die|Zunge|tongue||
+n|die|Lippe|lip||
+n|die|Schulter|shoulder||
+n|die|Hand|hand||
+n|das|Ohr|ear||
+n|das|Haar|hair||
+n|das|Bein|leg||
+n|das|Auge|eye||
+n|das|Herz|heart||
+n|der|Himmel|sky||
+n|der|Mond|moon||
+n|der|Regen|rain||
+n|der|Berg|mountain||
+n|der|Hund|dog||
+n|die|Wolke|cloud||
+n|die|Sonne|sun||
+n|die|Blume|flower||
+n|die|Temperatur|temperature||
+n|die|Katze|cat||
+n|das|Tier|animal|Tier = animal, Haustier = pet|
+n|das|Haustier|pet||
+n|das|Sonnenlicht|sunlight||
+n|das|Wetter|weather||
+n|das|Schwein|pig||
+n|das|Schaf|sheep||
+n|der|Bleistift|pencil||
+n|der|Kugelschreiber|ballpoint pen||
+n|der|Geburtstag|birthday||
+n|der|Kurs|course||
+n|der|Unterricht|lessons / class||
+n|die|Sprache|language||
+n|die|Stunde|hour||
+n|die|Jahreszeit|season||
+n|die|Arbeit|work||
+n|die|Hausaufgabe|homework||
+n|das|Bargeld|cash|Geld = money, Bargeld = cash|
+n|das|Problem|problem||
+n|das|Studium|studies (at university)||
+n|das|Internet|internet||
+n|der|Termin|appointment||
+n|der|Traum|dream||
+n|der|Schlaf|sleep||
+n|der|Fahrstuhl|lift / elevator||
+n|der|Schmerz|pain||
+n|die|Frage|question||
+n|die|Antwort|answer||
+n|die|Übung|exercise||
+n|die|Firma|company / firm||
+n|die|Hochzeit|wedding||
+n|das|Spielzeug|toy||
+n|das|Werkzeug|tool / tools||
+n|das|Spiel|game / play||
+n|das|Glück|luck / happiness|Glück = luck, Unglück = bad luck|
+n|das|Unglück|bad luck / accident||
+n|der|Wunsch|wish||
+n|der|Eintritt|entry / admission||
+n|der|Abend|evening||
+n|der|Spaß|fun||
+n|der|Fehler|mistake||
+n|die|Grippe|flu||
+n|die|Idee/Ahnung|idea||
+n|die|Sorte/Art|type / kind||
+n|die|Tafel|board||
+n|die|Ausstellung|exhibition||
+n|das|Verbot|ban||
+n|das|Treffen|meeting||
+n|das|Lied|song||
+n|das|Medikament|medicine||
+n|das|Klavier|piano||
+v||anfangen|to start||
+v||anrufen|to call (on the phone)||
+v||bekommen|to receive / to get||
+v||beginnen|to start / to begin||
+v||denken|to think||
+v||finden|to find||
+v||fernsehen|to watch TV||
+v||heißen|to be called||
+v||lieben|to love||
+v||schlafen|to sleep||
+v||treffen|to meet||
+v||tun|to do||
+v||verstehen|to understand||
+v||wehtun|to hurt||
+v||wissen|to know||
+v||einladen|to invite||
+v||stattfinden|to take place||
+v||abgeben|to hand in / to submit||
+v||arbeiten|to work||
+v||fragen|to ask||
+v||antworten|to answer||
+v||anbieten|to offer||
+v||aufhören|to stop||
+v||ausfüllen|to fill in / to fill out||
+v||bedeuten|to mean|Was bedeutet das? = What does it mean?|
+v||benutzen|to use||
+v||bringen|to bring||
+v||buchstabieren|to spell||
+v||danken|to thank||
+v||dauern|to last / to take (time)|Wie lange dauert das? = How long will it take?|
+v||drucken|to print||to push = drücken (with ü)
+v||enden|to end||
+v||entschuldigen|to apologise / to excuse||
+v||erklären|to explain||
+v||erlauben|to allow||
+v||feiern|to celebrate||
+v||gefallen|to like (to please)||
+v||gehören|to belong||
+v||gewinnen|to win||
+v||glauben|to believe||
+v||gratulieren|to congratulate||
+v||heiraten|to marry||
+v||aufräumen|to tidy up|e.g. a messy room that you are putting in order|
+v||lachen|to laugh||
+v||weinen|to cry||
+v||lernen|to learn||
+v||lesen|to read||
+v||mitbringen|to bring along||
+v||mitkommen|to come along||
+v||mitmachen|to join in / to take part||
+v||rauchen|to smoke||
+v||reparieren|to repair||
+v||scheinen|to shine||
+v||schicken|to send||
+v||schließen|to close||
+v||spielen|to play||
+v||stellen|to put / to place||
+v||studieren|to study (at university)||
+v||überweisen|to transfer (money)|Geld überweisen = to transfer money|
+v||verdienen|to earn|Geld verdienen = to earn money|
+p||Was bedeutet das?|What does it mean?||
+p||Wie lange dauert das?|How long will it take?||

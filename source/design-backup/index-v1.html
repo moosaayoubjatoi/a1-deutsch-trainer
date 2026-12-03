@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A1 Deutsch – Vocab Trainer by MJ</title>
+  <meta name="author" content="MJ">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" data-go="home">A1 <span>Deutsch</span> <small class="by">by MJ</small></div>
+    <button class="who" id="who" title="Switch profile"></button>
+    <div class="pill-stat fire" title="Day streak">🔥 <span id="streak">0</span></div>
+    <div class="pill-stat xp" title="XP today">⚡ <span id="xpToday">0</span></div>
+    <nav class="nav">
+      <button data-go="home" class="active">Home</button>
+      <button data-go="browse">Words</button>
+      <button data-go="settings">Settings</button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+  <p class="credit">A1 Deutsch Vocab Trainer · designed &amp; developed by MJ</p>
+  <div id="footer" class="footer hidden"><div class="inner"></div></div>
+
+  <script src="vocab.js"></script>
+  <script src="distractors.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+data/
+My_Description.md
+__pycache__/
+*.pyc
+.vercel/

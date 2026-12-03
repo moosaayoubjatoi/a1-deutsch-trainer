@@ -1,0 +1,8 @@
+data/
+source/
+My_Description.md
+HISTORY.md
+README.md
+*.py
+*.bat
+.gitignore
