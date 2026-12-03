@@ -332,3 +332,4 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
 - "Words started" tile shows the total too: e.g. **20** / 631 (total small and grey).
 - Home tile hover texts shortened (e.g. "Answered wrong – back today and tomorrow", "Right, but after 8 s – back tomorrow").
   ⏱ in "Words that trip you up" = right but after 8 s / unsure; wrong answers always count as ✗ (any time).
+- "Words that trip you up": ✗ red, ⏱ amber, ✓ green; counts that are 0 are hidden (e.g. "✗ 4 · ✓ 1").

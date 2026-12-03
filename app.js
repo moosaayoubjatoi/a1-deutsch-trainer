@@ -691,8 +691,8 @@
         <div class="card"><h2>Last 14 days</h2><div class="chart">${chart}</div>
           <div class="legend"><span><i style="background:var(--green)"></i>Right</span><span><i style="background:var(--red)"></i>Wrong</span></div></div>
         <div class="card"><h2>Words that trip you up</h2>
-          ${weakest.length ? `<ul class="weak-list">${weakest.map(w => { const p = prog(w.id); return `<li><span>${display(w)} – ${esc(w.en)}</span><span class="cnt">✗ ${p.wrong} · ${ic('clock')} ${p.slow || 0} · ✓ ${p.right}</span></li>`; }).join('')}</ul>
-            <div class="legend"><span>✗ wrong · ${ic('clock')} right but slow / unsure · ✓ right</span></div>`
+          ${weakest.length ? `<ul class="weak-list">${weakest.map(w => { const p = prog(w.id); return `<li><span>${display(w)} – ${esc(w.en)}</span><span class="cnt">${[p.wrong ? `<b class="c-bad">✗ ${p.wrong}</b>` : '', p.slow ? `<b class="c-slow">${ic('clock')} ${p.slow}</b>` : '', p.right ? `<b class="c-ok">✓ ${p.right}</b>` : ''].filter(Boolean).join(' · ')}</span></li>`; }).join('')}</ul>
+            <div class="legend"><span><b class="c-bad">✗</b> wrong · <b class="c-slow">${ic('clock')}</b> right but slow · <b class="c-ok">✓</b> right</span></div>`
             : '<p class="sub">No mistakes yet. Start a lesson!</p>'}</div>
       </div>`;
 
