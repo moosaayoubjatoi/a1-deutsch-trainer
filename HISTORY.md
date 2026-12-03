@@ -307,3 +307,5 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
   saves it and logs in; progress unchanged. Note: Supabase's built-in email only reaches the project owner's address.
 - Reminder: local and online are separate accounts – local = moosaayoub110@… (password only stored as a hash),
   online = the owner's professional Gmail.
+- Local password reset: run `python reset_password.py <email>` in this folder (a temporary double-click .bat was
+  made for this and deleted again at the user's request). Real protection of the local app = the Windows login.
