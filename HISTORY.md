@@ -330,3 +330,5 @@ Types: `n` noun, `v` verb, `a` adjective, `o` other, `p` sentence/phrase.
 - New `ui.js`: every `title="..."` explanation now shows a styled bubble (card colour, teal edge, follows light/dark)
   instead of the browser's white box. Desktop: hover / keyboard focus. Phone: tap a tile to see its explanation (3 s).
 - "Words started" tile shows the total too: e.g. **20** / 631 (total small and grey).
+- Home tile hover texts shortened (e.g. "Answered wrong – back today and tomorrow", "Right, but after 8 s – back tomorrow").
+  ⏱ in "Words that trip you up" = right but after 8 s / unsure; wrong answers always count as ✗ (any time).

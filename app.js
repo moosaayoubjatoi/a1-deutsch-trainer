@@ -637,12 +637,12 @@
     app.innerHTML = `
       <h1>Guten Tag${PROFILE ? ', ' + esc(PROFILE.name) : ''}!</h1>
       <div class="overview">
-        <div title="Words you saw for the very first time today (right or wrong)"><b>${d.newWords}</b><span>new today</span></div>
-        <div title="Words you have practised at least once, out of all ${total} A1 words"><b>${total - counts.new}<small class="of"> / ${total}</small></b><span>words started</span></div>
-        <div class="o" title="Answered wrong – you learn these again (they come back in 0–2 days)"><b>${counts.learning - revising}</b><span>to re-learn</span></div>
-        <div class="r" title="Answered right but slowly (or 'I wasn't sure') and not yet quick – comes back for revision"><b>${revising}</b><span>in revision</span></div>
-        <div class="b" title="Answered right in 6–8 seconds – next reviews after 4 and 8 days"><b>${counts.familiar}</b><span>familiar</span></div>
-        <div class="g" title="Answered right within 6 seconds – checked again after 16 days"><b>${counts.mastered}</b><span>mastered</span></div>
+        <div title="Seen for the first time today"><b>${d.newWords}</b><span>new today</span></div>
+        <div title="Practised at least once"><b>${total - counts.new}<small class="of"> / ${total}</small></b><span>words started</span></div>
+        <div class="o" title="Answered wrong – back today and tomorrow"><b>${counts.learning - revising}</b><span>to re-learn</span></div>
+        <div class="r" title="Right, but after 8 s – back tomorrow"><b>${revising}</b><span>in revision</span></div>
+        <div class="b" title="Right in 6–8 s – back in 4 days"><b>${counts.familiar}</b><span>familiar</span></div>
+        <div class="g" title="Right in under 6 s – back in 16 days"><b>${counts.mastered}</b><span>mastered</span></div>
         <div title="Not seen yet"><b>${counts.new}</b><span>not started</span></div>
       </div>
 
