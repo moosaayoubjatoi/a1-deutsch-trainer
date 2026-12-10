@@ -1954,8 +1954,8 @@ window.VOCAB = {
 "type": "other",
 "art": "",
 "de": "dabei",
-"en": "included / with it",
-"note": "Ist ein Balkon dabei? = Is a balcony included?",
+"en": "with it / present / included",
+"note": "Ich bin dabei. = I'm in / I'm there. · Ist ein Balkon dabei? = Is a balcony included?",
 "tip": ""
 },
 {
