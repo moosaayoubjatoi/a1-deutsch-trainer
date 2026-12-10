@@ -193,7 +193,7 @@ o||am|on (days, weekends)|e.g. am Montag, am Wochenende|
 o||im|in (months, seasons)|e.g. im Mai, im Sommer|
 o||für|for||
 o||seit|since / for (time)||
-o||dabei|with it / present||
+o||dabei|included / with it|Ist ein Balkon dabei? = Is a balcony included?|
 o||schon|already||
 o||Wo?|Where?||
 o||Wie groß?|How big?|Wie groß ist Ihre Wohnung? = How big is your apartment?|
@@ -202,7 +202,7 @@ o||Wann?|When?||
 o||jetzt|now||
 o||später|later||
 p||Wie groß ist Ihre Wohnung?|How big is your apartment?||
-p||Wie hoch ist die Miete?|How high is the rent?||
+p||Wie hoch ist die Miete?|How much is the rent?|word for word: How high is the rent?|
 #3|Essen & Trinken
 n|der|Saft|juice||
 n|der|Durst|thirst||thirsty = durstig

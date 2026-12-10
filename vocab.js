@@ -1954,8 +1954,8 @@ window.VOCAB = {
 "type": "other",
 "art": "",
 "de": "dabei",
-"en": "with it / present",
-"note": "",
+"en": "included / with it",
+"note": "Ist ein Balkon dabei? = Is a balcony included?",
 "tip": ""
 },
 {
@@ -2044,8 +2044,8 @@ window.VOCAB = {
 "type": "sentence",
 "art": "",
 "de": "Wie hoch ist die Miete?",
-"en": "How high is the rent?",
-"note": "",
+"en": "How much is the rent?",
+"note": "word for word: How high is the rent?",
 "tip": ""
 },
 {
