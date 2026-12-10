@@ -1985,7 +1985,7 @@ window.VOCAB = {
 "art": "",
 "de": "Wie groß?",
 "en": "How big?",
-"note": "Wie groß ist Ihre Wohnung?",
+"note": "Wie groß ist Ihre Wohnung? = How big is your apartment?",
 "tip": ""
 },
 {
@@ -1995,7 +1995,7 @@ window.VOCAB = {
 "art": "",
 "de": "Wie hoch?",
 "en": "How high? (How much?)",
-"note": "Wie hoch ist die Miete?",
+"note": "Wie hoch ist die Miete? = How high is the rent?",
 "tip": ""
 },
 {
@@ -2025,6 +2025,26 @@ window.VOCAB = {
 "art": "",
 "de": "später",
 "en": "later",
+"note": "",
+"tip": ""
+},
+{
+"id": "p-wie-groß-ist-ihre-wohnung",
+"lesson": 2,
+"type": "sentence",
+"art": "",
+"de": "Wie groß ist Ihre Wohnung?",
+"en": "How big is your apartment?",
+"note": "",
+"tip": ""
+},
+{
+"id": "p-wie-hoch-ist-die-miete",
+"lesson": 2,
+"type": "sentence",
+"art": "",
+"de": "Wie hoch ist die Miete?",
+"en": "How high is the rent?",
 "note": "",
 "tip": ""
 },

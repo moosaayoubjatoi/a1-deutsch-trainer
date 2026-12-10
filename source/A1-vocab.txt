@@ -196,11 +196,13 @@ o||seit|since / for (time)||
 o||dabei|with it / present||
 o||schon|already||
 o||Wo?|Where?||
-o||Wie groß?|How big?|Wie groß ist Ihre Wohnung?|
-o||Wie hoch?|How high? (How much?)|Wie hoch ist die Miete?|
+o||Wie groß?|How big?|Wie groß ist Ihre Wohnung? = How big is your apartment?|
+o||Wie hoch?|How high? (How much?)|Wie hoch ist die Miete? = How high is the rent?|
 o||Wann?|When?||
 o||jetzt|now||
 o||später|later||
+p||Wie groß ist Ihre Wohnung?|How big is your apartment?||
+p||Wie hoch ist die Miete?|How high is the rent?||
 #3|Essen & Trinken
 n|der|Saft|juice||
 n|der|Durst|thirst||thirsty = durstig
