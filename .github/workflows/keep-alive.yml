@@ -1,0 +1,26 @@
+# Keeps the free online database awake.
+# Supabase's free plan pauses / hibernates a project after about 7 days without activity,
+# and then logins in the online app fail. This job sends two tiny requests every 3 days.
+# The key below is the public "publishable" key that is already in config.js (safe by design).
+name: Keep online database awake
+
+on:
+  schedule:
+    - cron: '17 6 */3 * *'   # every 3 days at 06:17 UTC
+  workflow_dispatch:          # can also be started by hand (Actions tab → Run workflow)
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping database
+        env:
+          URL: https://vqwladtrxnkxibauctvj.supabase.co
+          KEY: sb_publishable_lOCGzzos80kyOl0J9nCU8w_frOkPWss
+        run: |
+          auth=$(curl -s -m 60 -o /dev/null -w '%{http_code}' -H "apikey: $KEY" "$URL/auth/v1/health")
+          rest=$(curl -s -m 60 -o /dev/null -w '%{http_code}' -H "apikey: $KEY" "$URL/rest/v1/progress?select=user_id&limit=1")
+          echo "auth: $auth  database: $rest"
+          # 200 = awake. 401 on the database is normal (anonymous visitors may not read progress).
+          if [ "$auth" != "200" ]; then echo "Online service did not answer normally"; exit 1; fi

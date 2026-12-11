@@ -119,7 +119,7 @@
       if (!r.ok) throw new Error(r.status);
       if (saveFailed) { saveFailed = false; toast('Saved again ✓'); }
     }).catch(() => {
-      if (!saveFailed) toast(CLOUD ? 'Could not save – check your internet connection.' : 'Could not save – is the black "A1 German" window still open?');
+      if (!saveFailed) toast(CLOUD ? (navigator.onLine === false ? 'Could not save – no internet. Your answers are kept and saved with your next answer.' : 'Could not save – the online service is briefly unavailable. Your answers are kept and saved with your next answer.') : 'Could not save – is the black "A1 German" window still open?');
       saveFailed = true;
     });
   }
@@ -414,7 +414,9 @@
     try {
       const r = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
       return { ok: r.ok, status: r.status, data: await r.json().catch(() => ({})) };
-    } catch { return { ok: false, status: 0, data: { error: CLOUD ? 'No connection – check your internet and try again.' : 'App server not running – start "Start A1 German.bat".' } }; }
+    } catch { return { ok: false, status: 0, data: { error: !CLOUD ? 'App server not running – start "Start A1 German.bat".'
+      : navigator.onLine === false ? 'No internet – check your Wi-Fi or mobile data and try again.'
+      : 'The online service is waking up or briefly unavailable (your internet is fine). Please wait a minute and try again.' } }; }
   }
 
   function openProfile(p, token) {

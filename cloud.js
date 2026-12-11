@@ -37,6 +37,7 @@
     const r = await realFetch(C.url + '/auth/v1/' + path, { method: 'POST', headers, body: JSON.stringify(body || {}) });
     return { ok: r.ok, status: r.status, d: await r.json().catch(() => ({})) };
   }
+  const DOWN = 'The online service is waking up or briefly unavailable (your internet is fine). Please wait a minute and try again.';
   const authMsg = d => d.msg || d.error_description || d.message || d.error || 'Something went wrong.';
 
   async function token() {                    // valid access token, refreshed when it is about to expire
@@ -87,6 +88,7 @@
 
   async function login(email, password) {
     const r = await auth('token?grant_type=password', { email, password });
+    if (r.status >= 500) return reply(503, { error: DOWN });
     if (!r.ok) {
       const m = authMsg(r.d);
       return reply(401, { error: /confirm/i.test(m) ? 'Please confirm your email first – click the link in the email we sent you.' : 'Wrong email or password.' });
@@ -116,6 +118,7 @@
       if (String(body.password || '').length < 6) return reply(400, { error: 'The password needs at least 6 characters.' });
       const r = await auth('signup?redirect_to=' + encodeURIComponent(location.origin + location.pathname),
         { email, password: body.password, data: { name } });
+      if (r.status >= 500) return reply(503, { error: DOWN });
       if (!r.ok) return reply(400, { error: /already|duplicate|exists/i.test(authMsg(r.d)) ? 'This email already has an account – please log in.' : authMsg(r.d) });
       const user = r.d.user || r.d;
       if (!r.d.access_token) {                 // email confirmation is switched on
